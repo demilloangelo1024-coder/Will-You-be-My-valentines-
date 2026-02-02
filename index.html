@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Valentine?</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      height: 100vh;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+    .box {
+      position: relative;
+      width: 300px;
+      height: 200px;
+    }
+    button {
+      font-size: 18px;
+      padding: 10px 20px;
+      margin: 10px;
+    }
+    #no {
+      position: absolute;
+    }
+  </style>
+</head>
+<body>
+  <h1>Kriz-telle Will you be my Valentine? ❤️</h1>
+
+  <div class="box">
+    <button onclick="yes()">Yes</button>
+    <button id="no">No</button>
+  </div>
+
+  <script>
+    const no = document.getElementById("no");
+
+    function move() {
+      no.style.left = Math.random() * 200 + "px";
+      no.style.top = Math.random() * 120 + "px";
+    }
+
+    no.addEventListener("mouseover", move);
+    no.addEventListener("touchstart", move);
+
+    function yes() {
+      document.body.innerHTML =
+        "<h1>Yay ❤️</h1><p>See you on Valentine’s 💘</p>";
+    }
+  </script>
+</body>
+</html>
